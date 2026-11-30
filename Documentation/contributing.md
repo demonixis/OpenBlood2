@@ -27,4 +27,4 @@ and hash snapshots; update maintained links after moves. Historical reports keep
 their dated scope. Filenames are lowercase except repository entrypoints.
 
 AI-assisted changes require the same source review and verification. Imported
-code keeps its notices; see [LICENSE](../LICENSE) and [provenance](implementation/provenance.md).
+code keeps its notices; see [LICENSE](../LICENSE), [NOTICE](../NOTICE) and [provenance](implementation/provenance.md).

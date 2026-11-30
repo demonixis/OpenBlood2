@@ -38,5 +38,12 @@ inspector, `debug` for debugging. See [setup and controls](Documentation/getting
 Read [AGENTS.md](AGENTS.md) and [contributing](Documentation/contributing.md).
 Reuse original rules, record adaptations, test behavior and keep commercial
 assets external. AI-assisted changes require the same review and verification.
-Original contributions use the [MIT License](LICENSE); imported material keeps
-its own notices. See [provenance](Documentation/implementation/provenance.md).
+Original contributions use the [Apache License 2.0](LICENSE) (see
+[NOTICE](NOTICE)); imported material keeps its own notices. See
+[provenance](Documentation/implementation/provenance.md).
+
+OpenBlood2 is an independent, unofficial project and is not affiliated with or
+endorsed by the rights holders of *Blood II: The Chosen*. No commercial game
+assets are included; playing the full game requires your own legal copy, and
+third-party distributions ("repacks") bundling commercial assets are not
+authorized, endorsed or supported.

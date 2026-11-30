@@ -1,0 +1,24 @@
+OpenBlood2
+Copyright 2026 Yannick Comte and OpenBlood2 contributors
+https://github.com/demonixis/OpenBlood2
+
+Original engine, tooling, shaders, localization, and reconstruction code in
+OpenBlood2 is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Imported and adapted Blood II: The Chosen game code under src/game/original/
+remains subject to its original copyright holders' rights and notices. See
+Documentation/implementation/provenance.md for source provenance and
+third-party dependency notices (licenses/).
+
+Non-affiliation and commercial game data:
+OpenBlood2 is an independent, unofficial open-source project and is not
+affiliated with, endorsed by, or sponsored by the copyright or trademark
+holders of Blood II: The Chosen or LithTech.
+
+OpenBlood2 distributes no commercial game assets. Running the retail game or
+The Nightmare Levels requires a legitimately owned copy of Blood II: The
+Chosen; the optional demo download installs only the free 1998 Blood II demo.
+Third-party redistributions or "repacks" that bundle commercial game assets
+with OpenBlood2 are not authorized, endorsed, or supported by this project.
+Under Section 6 of the Apache License 2.0, the OpenBlood2 name and author
+names may not be used to endorse or promote third-party distributions.

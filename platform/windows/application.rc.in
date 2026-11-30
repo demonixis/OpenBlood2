@@ -20,7 +20,7 @@ BEGIN
             VALUE "FileDescription", "@BLOOD2_RC_DESCRIPTION@"
             VALUE "FileVersion", "@PROJECT_VERSION@"
             VALUE "InternalName", "@BLOOD2_RC_FILE_NAME@"
-            VALUE "LegalCopyright", "OpenBlood2 contributors, MIT license"
+            VALUE "LegalCopyright", "OpenBlood2 contributors, Apache-2.0 license"
             VALUE "OriginalFilename", "@BLOOD2_RC_FILE_NAME@"
             VALUE "ProductName", "OpenBlood 2"
             VALUE "ProductVersion", "@PROJECT_VERSION@"
